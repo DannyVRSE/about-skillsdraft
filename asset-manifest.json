@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/about-skillsdraft/static/css/main.7a86692d.css",
+    "main.js": "/about-skillsdraft/static/js/main.3298aac0.js",
+    "index.html": "/about-skillsdraft/index.html",
+    "main.7a86692d.css.map": "/about-skillsdraft/static/css/main.7a86692d.css.map",
+    "main.3298aac0.js.map": "/about-skillsdraft/static/js/main.3298aac0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7a86692d.css",
+    "static/js/main.3298aac0.js"
+  ]
+}
